@@ -99,7 +99,14 @@ Me chamo Raisa Andrade, sou brasileira e moro em Portugal, concluí este ano (20
     style="padding-right: 10px;" 
     src="https://seekvectorlogo.com/wp-content/uploads/2019/11/outsystems-vector-logo.png"  
 />
-
+  </a> 
+    <a href="https://github.com/raisandrade_developer?tab=repositories&sort=stargazers">
+        <img 
+            alt="Total de estrelas" 
+            title="Total de estrelas GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/stars/raisandrade_developer?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+        />
+    </a>
          
 <br/>
 <br/>
